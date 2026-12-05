@@ -236,6 +236,32 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-xCp0Nmr-kZs",
+   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-05",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=xCp0Nmr-kZs",
+   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
+   "id": "yt-dN8DBnQZErw",
+   "title": "Best Warzone IGL in The Game 🏆",
+   "category": "Video",
+   "added": "2026-12-05",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=dN8DBnQZErw",
+   "overview": "Best Warzone IGL in The Game 🏆",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-5q8rq6RSLFk",
    "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
    "category": "Video",
@@ -1053,6 +1079,12 @@
   "news-92a535621d99",
   "news-f8b3bc133de9",
   "news-e7777d96d3f7",
-  "news-f15ae870eed4"
+  "news-f15ae870eed4",
+  "yt-jWwHnsmrCsM",
+  "news-83f65b81dd2d",
+  "news-16b497a5268c",
+  "news-8c31782b6148",
+  "news-a6801e907366",
+  "news-b6c7897bd443"
  ]
 }
