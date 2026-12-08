@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-QotSpaZLZBI",
+   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-08",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=QotSpaZLZBI",
+   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-Q8fHXg1pb9k",
    "title": "Killing Twitch Streamers On Warzone",
    "category": "Video",
@@ -741,19 +754,6 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt--l8RQAsBNNQ",
-   "title": "Goodbye STRIGA, Hello ISO NIGHSHADE in Warzone!",
-   "category": "Video",
-   "added": "2026-11-17",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=-l8RQAsBNNQ",
-   "overview": "Goodbye STRIGA, Hello ISO NIGHSHADE in Warzone!",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
@@ -1132,6 +1132,18 @@
   "news-eecd3dca7c48",
   "news-ae7d77169034",
   "news-ba5cbe6735d3",
-  "news-82cb6ef5b59f"
+  "news-82cb6ef5b59f",
+  "news-2db6bd140461",
+  "news-2fa647cd22e5",
+  "news-20f99819ae2d",
+  "news-811af2ff459a",
+  "news-8468dacc2e2f",
+  "news-c8669c730fbb",
+  "news-4e850f440e28",
+  "news-4d35b1b947c6",
+  "news-be94463e84ed",
+  "news-cdf92289f69f",
+  "news-e1d65fb6f37c",
+  "news-d4cc079ae337"
  ]
 }
