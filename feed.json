@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-F77krk8u0uY",
+   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-09",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=F77krk8u0uY",
+   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-QotSpaZLZBI",
    "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
    "category": "Video",
@@ -741,37 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": true
-  },
-  {
-   "id": "yt-_Aua_CuBsRo",
-   "title": "WHOS REMEMBERS THIS ANNOUNCER FROM BLACK OPS 2?!  #warzone #cythetv #callofduty #mw4 #cod #gaming",
-   "category": "Video",
-   "added": "2026-11-20",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=_Aua_CuBsRo",
-   "overview": "WHOS REMEMBERS THIS ANNOUNCER FROM BLACK OPS 2?!  #warzone #cythetv #callofduty #mw4 #cod #gaming",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
-  "news-39dd50bb65c2",
-  "news-bfcdf9e474ec",
-  "yt-3muCyt4vGUE",
-  "news-a6b6d14b961d",
-  "news-5e2abc30ebd0",
-  "news-053a4b41ed55",
-  "news-26c018d8f8a2",
-  "news-82bf842c0d06",
-  "news-a45816b56e78",
-  "news-c070aae2aee5",
-  "news-5552a3a92c34",
-  "news-4c17432888fe",
-  "news-18d46b566f97",
-  "news-d927a25f70c2",
-  "news-fd913d4450b5",
   "news-ae08a9c6667d",
   "news-ba787d76b5cf",
   "news-1f046d8a47c5",
@@ -1156,6 +1141,21 @@
   "news-d315c9b250f5",
   "news-6c44f1196558",
   "news-e6cd976533a3",
-  "news-aeb14b505050"
+  "news-aeb14b505050",
+  "yt-vBdueDXP0PU",
+  "news-6625d6c9256b",
+  "news-9af32ca17a27",
+  "news-1191201f02a4",
+  "news-fc868db7cc16",
+  "news-ef628a326df5",
+  "news-ac8871be8a48",
+  "news-788af486d034",
+  "news-7dc339f2919e",
+  "news-49432b91fb35",
+  "news-068513383820",
+  "news-55b5385d48ea",
+  "news-dbdccac00088",
+  "news-64b0bb960de8",
+  "news-3975d23f1379"
  ]
 }
