@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-c6dmFdG_uPo",
+   "title": "The MOST FEARED Duo on Warzone 🏆",
+   "category": "Video",
+   "added": "2026-12-13",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=c6dmFdG_uPo",
+   "overview": "The MOST FEARED Duo on Warzone 🏆",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-TndGr4snV54",
    "title": "🔴 LIVE | $40,000 ZODIAC TOURNEY | @DiazBiffle",
    "category": "Video",
@@ -741,23 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": true
-  },
-  {
-   "id": "yt-mR-S-5gc1ws",
-   "title": "Lovin this Warzone!  #warzone #cythetv #callofduty #mw4 #cod #gaming",
-   "category": "Video",
-   "added": "2026-11-23",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=mR-S-5gc1ws",
-   "overview": "Lovin this Warzone!  #warzone #cythetv #callofduty #mw4 #cod #gaming",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
-  "news-69f587eead5a",
   "news-67a8cf3826c6",
   "news-248f687302e8",
   "news-34c38dafccc1",
@@ -1156,6 +1155,7 @@
   "news-20ac3f8a5b9c",
   "news-7053da3b13ee",
   "news-7ef0269d26bd",
-  "news-9c0564ba3bd4"
+  "news-9c0564ba3bd4",
+  "news-4e68e7bea3b5"
  ]
 }
