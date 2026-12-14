@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-A2TXKfgcTWc",
+   "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-14",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=A2TXKfgcTWc",
+   "overview": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-c6dmFdG_uPo",
    "title": "The MOST FEARED Duo on Warzone 🏆",
    "category": "Video",
@@ -741,30 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": true
-  },
-  {
-   "id": "yt-i2Qigon8gZw",
-   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "category": "Video",
-   "added": "2026-11-23",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=i2Qigon8gZw",
-   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
   }
  ],
  "skipped": [
-  "news-67a8cf3826c6",
-  "news-248f687302e8",
-  "news-34c38dafccc1",
-  "news-cc363c13d2a0",
-  "news-194d365aedbf",
-  "news-b69b2f8ae7b9",
-  "news-a4e0deb63b5f",
-  "news-d092d6d02d22",
   "news-c7044c9c35f5",
   "news-29c58fc8cd03",
   "news-223140ecd6e6",
@@ -1156,6 +1148,14 @@
   "news-7053da3b13ee",
   "news-7ef0269d26bd",
   "news-9c0564ba3bd4",
-  "news-4e68e7bea3b5"
+  "news-4e68e7bea3b5",
+  "yt-z8IbAHjpvts",
+  "news-63f119c9c899",
+  "news-a1167a15f6df",
+  "news-bba8307bf061",
+  "news-23c7363a649f",
+  "news-abdd978b9aba",
+  "news-3025b78d8d9e",
+  "news-a2fd914309b2"
  ]
 }
