@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-1m3P7AxNhqY",
+   "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-16",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=1m3P7AxNhqY",
+   "overview": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-qd-U83b9QTM",
    "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
    "category": "Video",
@@ -256,6 +269,19 @@
    "source": "",
    "video": "https://www.youtube.com/watch?v=W9MqCphyHGs",
    "overview": "Nobody would win this chall😂",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
+   "id": "yt-PuvNkuvTNSc",
+   "title": "WORLD CHAMP's CLASS AT THE END  #warzone #callofduty #cythetv #cod #gaming #shorts",
+   "category": "Video",
+   "added": "2026-12-15",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=PuvNkuvTNSc",
+   "overview": "WORLD CHAMP's CLASS AT THE END  #warzone #callofduty #cythetv #cod #gaming #shorts",
    "why": "",
    "how": "",
    "nav": "",
@@ -728,42 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt-BigcgOvBwVg",
-   "title": "How Warzone Pros Play a High-Stakes Kill Race",
-   "category": "Video",
-   "added": "2026-11-25",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=BigcgOvBwVg",
-   "overview": "How Warzone Pros Play a High-Stakes Kill Race",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
-  },
-  {
-   "id": "yt-bexLPQPFCe8",
-   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "category": "Video",
-   "added": "2026-11-24",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=bexLPQPFCe8",
-   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
   }
  ],
  "skipped": [
-  "news-44e83dafed8f",
-  "news-f335f3784cd5",
-  "news-57c5192c7508",
-  "news-bbaa97757cb4",
-  "news-e23822317ec9",
-  "news-aa154467694b",
-  "yt-0NhXf7UkWNg",
   "news-0df5d6ac4c2b",
   "news-f310717bfba3",
   "news-d6b925636680",
@@ -1156,6 +1149,13 @@
   "news-52cd3ef1a8ad",
   "news-99d471ec9179",
   "news-2c1193cbc16e",
-  "news-aa21ee27acf9"
+  "news-aa21ee27acf9",
+  "news-58b141cbf2df",
+  "news-087d6edfa6be",
+  "news-7215e27d03ad",
+  "news-da617039dfcb",
+  "news-a7ef65374386",
+  "news-637c049cc98a",
+  "news-746390e57a28"
  ]
 }
