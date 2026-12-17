@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-r_UulYr4miU",
+   "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-17",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=r_UulYr4miU",
+   "overview": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-1m3P7AxNhqY",
    "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
    "category": "Video",
@@ -256,6 +269,19 @@
    "source": "",
    "video": "https://www.youtube.com/watch?v=NzaN31o-Phg",
    "overview": "#1 WARZONE PRO in THE WORLD w/BEST META LOADOUT",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
+   "id": "yt-sEyVkitaGyA",
+   "title": "How to Win More Fights Like a Warzone Pro",
+   "category": "Video",
+   "added": "2026-12-16",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=sEyVkitaGyA",
+   "overview": "How to Win More Fights Like a Warzone Pro",
    "why": "",
    "how": "",
    "nav": "",
@@ -728,36 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": true
-  },
-  {
-   "id": "yt-2GvcYksb-4Y",
-   "title": "The Ultimate Warzone Breakdown",
-   "category": "Video",
-   "added": "2026-11-26",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=2GvcYksb-4Y",
-   "overview": "The Ultimate Warzone Breakdown",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
-  },
-  {
-   "id": "yt-p3Wsl-v1mCU",
-   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "category": "Video",
-   "added": "2026-11-26",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=p3Wsl-v1mCU",
-   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
   }
  ],
  "skipped": [
-  "news-5ca4daf913b7",
   "news-721af1dc1338",
   "news-2fdfd8ac34bc",
   "news-677a4b193f72",
@@ -1156,6 +1155,7 @@
   "news-67066208df12",
   "news-5e4302dda599",
   "news-0b4796765fec",
-  "news-16e3f0ad67b7"
+  "news-16e3f0ad67b7",
+  "news-125c5157584d"
  ]
 }
