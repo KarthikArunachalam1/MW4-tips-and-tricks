@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-q-El-n08NYQ",
+   "title": "Hisoka and Epsi TAKEOVER Warzone 🥇",
+   "category": "Video",
+   "added": "2026-12-18",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=q-El-n08NYQ",
+   "overview": "Hisoka and Epsi TAKEOVER Warzone 🥇",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
    "id": "yt-r_UulYr4miU",
    "title": "🔴 LIVE | WARZONE SEASON 1.5 META! | @DiazBiffle",
    "category": "Video",
@@ -360,6 +373,32 @@
    "source": "",
    "video": "https://www.youtube.com/watch?v=c6dmFdG_uPo",
    "overview": "The MOST FEARED Duo on Warzone 🏆",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
+   "id": "yt-ItzE4V-zpNI",
+   "title": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
+   "category": "Video",
+   "added": "2026-12-12",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=ItzE4V-zpNI",
+   "overview": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": false
+  },
+  {
+   "id": "yt-j1px72lcK9c",
+   "title": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
+   "category": "Video",
+   "added": "2026-12-12",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=j1px72lcK9c",
+   "overview": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
    "why": "",
    "how": "",
    "nav": "",
@@ -715,49 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": true
-  },
-  {
-   "id": "yt-1LaKdgyJsgo",
-   "title": "My New KILL RECORD with BROKEN META LOADOUT 😈 (MW4 Warzone)",
-   "category": "Video",
-   "added": "2026-11-27",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=1LaKdgyJsgo",
-   "overview": "My New KILL RECORD with BROKEN META LOADOUT 😈 (MW4 Warzone)",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
-  },
-  {
-   "id": "yt-aHn8ulNELDo",
-   "title": "DON'T be like this squad or else... #callofduty  #cythetv #mw4 #gaming  #viral  #warzone",
-   "category": "Video",
-   "added": "2026-11-27",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=aHn8ulNELDo",
-   "overview": "DON'T be like this squad or else... #callofduty  #cythetv #mw4 #gaming  #viral  #warzone",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
-  },
-  {
-   "id": "yt-8pCR-sVaBlQ",
-   "title": "150 Kills on Rebirth Island and Zodiac 👑",
-   "category": "Video",
-   "added": "2026-11-27",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=8pCR-sVaBlQ",
-   "overview": "150 Kills on Rebirth Island and Zodiac 👑",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
-  "news-ed5b2bad712f",
   "news-fd12f8210838",
   "news-2afcd747dc09",
   "news-b9b440a08df9",
@@ -1156,6 +1155,7 @@
   "news-d2b872e9bb64",
   "news-b4f78bc788ca",
   "news-a76ad99ffcf1",
-  "news-4dd4bfd697f9"
+  "news-4dd4bfd697f9",
+  "news-258b922900da"
  ]
 }
