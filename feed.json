@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-65CgwOYY5YI",
+   "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-19",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=65CgwOYY5YI",
+   "overview": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-q-El-n08NYQ",
    "title": "Hisoka and Epsi TAKEOVER Warzone 🥇",
    "category": "Video",
@@ -741,24 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt-JsHfjDqg4Mg",
-   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "category": "Video",
-   "added": "2026-11-29",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=JsHfjDqg4Mg",
-   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
   }
  ],
  "skipped": [
-  "news-0fb410e1d6cc",
-  "news-8ce099961bc3",
   "news-92a535621d99",
   "news-f8b3bc133de9",
   "news-e7777d96d3f7",
@@ -1156,6 +1154,8 @@
   "news-2326d5252848",
   "news-50d9766a44fc",
   "news-e8b87c564f91",
-  "news-886ccc30ff93"
+  "news-886ccc30ff93",
+  "news-56b5f3b53c00",
+  "news-64783293d053"
  ]
 }
