@@ -249,6 +249,19 @@
    "advantage": false
   },
   {
+   "id": "yt-TGSdJrfR0qQ",
+   "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-23",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=TGSdJrfR0qQ",
+   "overview": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-bumBW-JMxTY",
    "title": "How To Win More Warzone Games",
    "category": "Video",
@@ -741,33 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt-M-CevA_IO0I",
-   "title": "He Wants To Be My Boyfriend?!",
-   "category": "Video",
-   "added": "2026-11-29",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=M-CevA_IO0I",
-   "overview": "He Wants To Be My Boyfriend?!",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
-  "news-aeb14b505050",
-  "yt-vBdueDXP0PU",
-  "news-6625d6c9256b",
-  "news-9af32ca17a27",
-  "news-1191201f02a4",
-  "news-fc868db7cc16",
-  "news-ef628a326df5",
-  "news-ac8871be8a48",
-  "news-788af486d034",
-  "news-7dc339f2919e",
-  "news-49432b91fb35",
   "news-068513383820",
   "news-55b5385d48ea",
   "news-dbdccac00088",
@@ -1156,6 +1145,17 @@
   "news-ee9e014a28cd",
   "news-da179867bd17",
   "news-95c4d98d2cb1",
-  "news-2b6e7ec7582b"
+  "news-2b6e7ec7582b",
+  "yt-Haz7syfkQS0",
+  "yt-aWGwIUn9JN0",
+  "yt-9iLL3GpbNSQ",
+  "yt-D-7QA-UnuVE",
+  "yt-smPbQLtxQZQ",
+  "news-5c4377c58e3c",
+  "news-7204a782fcde",
+  "news-19a26d17acb5",
+  "news-7a6db947af7f",
+  "news-6babb057fe8e",
+  "news-cce8f43d3a97"
  ]
 }
