@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-8zO7b9amG9A",
+   "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2026-12-28",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=8zO7b9amG9A",
+   "overview": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-sNqKJGU3BUU",
    "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
    "category": "Video",
@@ -741,24 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt-OK0TdDTfC3I",
-   "title": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "category": "Video",
-   "added": "2026-12-06",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=OK0TdDTfC3I",
-   "overview": "🔴 LIVE | NEW MW4 WARZONE UPDATE WITH NEW META | @DiazBiffle",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": true
   }
  ],
  "skipped": [
-  "news-abcad18ea8b7",
-  "news-5b1ae7cab475",
   "news-a1ea93ccf7b1",
   "news-6510f926c0c3",
   "news-eafd80c0e51e",
@@ -1156,6 +1154,8 @@
   "news-bd378e497670",
   "news-062f4a72e194",
   "news-460349847d2c",
-  "news-84e3b7784548"
+  "news-84e3b7784548",
+  "news-b4aa98581761",
+  "news-3b288cab501f"
  ]
 }
