@@ -757,7 +757,6 @@
   }
  ],
  "skipped": [
-  "news-29f7216c8cff",
   "news-abcad18ea8b7",
   "news-5b1ae7cab475",
   "news-a1ea93ccf7b1",
@@ -1156,6 +1155,7 @@
   "news-e9cde8c592a8",
   "news-bd378e497670",
   "news-062f4a72e194",
-  "news-460349847d2c"
+  "news-460349847d2c",
+  "news-84e3b7784548"
  ]
 }
