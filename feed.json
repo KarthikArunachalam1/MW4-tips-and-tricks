@@ -757,15 +757,6 @@
   }
  ],
  "skipped": [
-  "news-9597bd348b17",
-  "news-842ae393a245",
-  "news-84c8e557a2b8",
-  "news-1fdf69e21ea1",
-  "news-806a39053ec6",
-  "news-9388f97b2375",
-  "news-bda0e7a10275",
-  "news-855a54cf5e49",
-  "news-d1ba4ada343b",
   "news-fd1cd23fc733",
   "news-a9e26c0d2a16",
   "news-bb551b32ab2b",
@@ -1156,6 +1147,15 @@
   "news-861d61eeb082",
   "news-7beb8d0fba1b",
   "news-44f3d6fa092d",
-  "news-f7b5a8200c1b"
+  "news-f7b5a8200c1b",
+  "news-a245c599f6bb",
+  "news-69a0b23f73d8",
+  "news-2bb255592589",
+  "news-5a41ec0cc955",
+  "news-4cde90a2ab15",
+  "news-de6b3df78241",
+  "news-2ac4e905612e",
+  "news-c69dbe96533c",
+  "news-39cf4811409d"
  ]
 }
