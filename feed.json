@@ -236,6 +236,19 @@
    "video": "https://www.youtube.com/results?search_query=warzone+how+to+improve+positioning"
   },
   {
+   "id": "yt-BXKWFQTeCS0",
+   "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "category": "Video",
+   "added": "2027-01-02",
+   "source": "",
+   "video": "https://www.youtube.com/watch?v=BXKWFQTeCS0",
+   "overview": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
+   "why": "",
+   "how": "",
+   "nav": "",
+   "advantage": true
+  },
+  {
    "id": "yt-1IxBP5afjbE",
    "title": "🔴 LIVE | #1 WARZONE PRO WITH NEW META | @DiazBiffle",
    "category": "Video",
@@ -741,24 +754,9 @@
    "how": "",
    "nav": "",
    "advantage": false
-  },
-  {
-   "id": "yt-j1px72lcK9c",
-   "title": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
-   "category": "Video",
-   "added": "2026-12-12",
-   "source": "",
-   "video": "https://www.youtube.com/watch?v=j1px72lcK9c",
-   "overview": "Saturday Sweat Session | High-Kill Warzone & Resurgence",
-   "why": "",
-   "how": "",
-   "nav": "",
-   "advantage": false
   }
  ],
  "skipped": [
-  "news-bb551b32ab2b",
-  "news-892004f2701c",
   "news-ac1b45188589",
   "news-6d8db769e17a",
   "news-2af1fe7d388d",
@@ -1156,6 +1154,8 @@
   "news-c69dbe96533c",
   "news-39cf4811409d",
   "news-1db4bd17ea7a",
-  "news-4292f70cac44"
+  "news-4292f70cac44",
+  "yt-k0GKOJEa3jQ",
+  "news-cf598aa77f4f"
  ]
 }
